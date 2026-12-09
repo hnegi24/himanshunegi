@@ -1,0 +1,22 @@
+<svg id="logo" width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0" stop-color="#5a1426"></stop><stop offset="1" stop-color="#2a0610"></stop></radialGradient>
+ <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="200" y1="150" x2="880" y2="930"><stop offset="0" stop-color="#f3dc9b"></stop><stop offset=".5" stop-color="#d4ad57"></stop><stop offset="1" stop-color="#9a7428"></stop></linearGradient>
+ <path id="arcTop" d="M 190 540 A 350 350 0 0 1 890 540"></path>
+ <path id="arcBot" d="M 175 540 A 365 365 0 0 0 905 540"></path>
+</defs>
+<rect width="1080" height="1080" fill="url(#bg)"></rect>
+<circle cx="540" cy="540" r="468" fill="none" stroke="url(#gold)" stroke-width="4"></circle>
+<circle cx="540" cy="540" r="448" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".6"></circle>
+<!-- LOOKS -->
+<text x="540" y="372" text-anchor="middle" font-family="Mont" font-weight="600" font-size="78" letter-spacing="30" fill="url(#gold)" dx="15">LOOKS</text>
+<!-- 11 -->
+<text x="540" y="715" text-anchor="middle" font-family="Corm" font-weight="600" font-size="400" fill="url(#gold)" letter-spacing="40" dx="20" style="font-variant-numeric:lining-nums">11</text>
+<!-- hair swoosh -->
+<path d="M 350 752 C 470 712, 650 722, 745 655 C 660 740, 470 735, 350 752 Z" fill="url(#gold)"></path>
+<!-- divider -->
+<line x1="400" y1="800" x2="680" y2="800" stroke="url(#gold)" stroke-width="2"></line>
+<circle cx="540" cy="800" r="6" fill="url(#gold)"></circle>
+<text x="540" y="855" text-anchor="middle" font-family="Mont" font-weight="500" font-size="40" letter-spacing="16" dx="8" fill="#f6efe4">UNISEX SALON</text>
+<text x="540" y="912" text-anchor="middle" font-family="Mont" font-weight="500" font-size="24" letter-spacing="12" dx="6" fill="url(#gold)">DEHRADUN</text>
+</svg>
